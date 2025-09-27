@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flask App</title>
+</head>
+<body>
+    <h1> Welcome, {{user_name}}</h1>
+    <h2>Your Spells:</h2>
+    <ul>
+        {% for spell in spells %}
+            <li>{{ spell.title }}: {{ spell.content }}</li>
+        {% endfor %}
+    </ul>
+    <a href="/add_spell">Add a new spell</a>
+    {% if current_user.is_authenticated %}
+        <p>Hello, {{ current_user.username }}!</p>
+        <a href="/logout">Logout</a>
+    {% else %}
+        <a href="/login">Login</a> | <a href="/register">Register</a>
+    {% endif %}
+</body>
+</html> 

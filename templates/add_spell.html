@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flask App</title>
+</head>
+<body>
+    <h1>Welcome to My Flask App</h1>
+    <form action="/add_spell" method="post">
+        <label for="title">Spell Title:</label>
+        <input type="text" id="title" name="title" required>
+        <br>
+        <label for="content">Spell Content:</label>
+        <textarea id="content" name="content" required></textarea>
+        <br>
+        <button type="submit">Add Spell</button>
+    </form>
+</body>
+</html>
